@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track my order : FoodExpress</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>FoodExpress</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="track.html">Track my order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Track my order</h2>
+      <p>Enter your order number to receive the delivery status
+         by email.</p>
+
+      <form id="trackForm" onsubmit="confirmSubmission(event)">
+        <label for="orderNumber">Order number:</label>
+        <input type="text" id="orderNumber" name="order_number"
+               placeholder="E.g. FE-2026-0042" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"
+               placeholder="E.g. name@example.com" required>
+
+        <button type="submit" class="btn-primary">
+          Track my order
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>FoodExpress, Rabat, 2026</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
